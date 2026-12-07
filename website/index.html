@@ -1,0 +1,87 @@
+---
+layout: sections
+title: "Beyond the Noise: Clarifying AI's Impact on Learning"
+nav_title: Home
+nav_order: 0
+description: A conference at Carnegie Mellon University, May 24-25, 2027, on data-informed investigations of AI's impact on learning in higher education.
+---
+<div class="hero cmu-photo-hero--short" role="img" aria-label="Students talk around a laptop at a table by a window, under floating charts." data-img="{{ '/images/hero-1400x420.jpg' | relative_url }}" style="background-image:url({{ '/images/hero-900x600.jpg' | relative_url }})"></div>
+
+<div class="content wide">
+  <div>
+    <p class="cmu-eyebrow">May 24-25, 2027 at Carnegie Mellon University, Pittsburgh</p>
+    <h1>Beyond the Noise: Clarifying AI's Impact on Learning</h1>
+    <p class="cmu-lead">A conference to promote data-informed investigations of AI's impact in higher education.</p>
+  </div>
+</div>
+
+<div class="content wide blue invert">
+  <div>
+    <div class="cmu-cta-row">
+      <a class="btn ghost" href="{{ site.subscribe_url }}">Subscribe for Event Updates</a>
+      <a class="cta" href="{{ '/call-for-proposals/' | relative_url }}">Read the Call for Proposals</a>
+    </div>
+  </div>
+</div>
+
+<div class="content">
+  <div>
+    <h1>Why This Conference</h1>
+    <p>
+      This 1.5-day conference brings together faculty (as teachers and researchers), educational
+      developers, technologists, administrators and funders to discuss
+      <strong>rigorous, data-informed investigations on how AI impacts student learning, student
+      experience and the overall educational process.</strong>
+    </p>
+    <p>Our goal is twofold:</p>
+    <ul>
+      <li>Share transferable, research-based strategies and results regarding AI use (or nonuse) in teaching and learning.</li>
+      <li>Equip participants with new perspectives and practices from such research, so they can bring ideas back to their institutions and conduct or support similar investigations.</li>
+    </ul>
+    <p>
+      We hope you will join us in building a community committed to moving discussions of AI and
+      education beyond anecdotes and toward data-informed strategies and implementation.
+    </p>
+
+    <p><a class="cta" href="{{ '/about/' | relative_url }}">Read About the Conference</a></p>
+  </div><div class="sidebar">
+    <div class="events simple">
+      <h1>The Conference</h1>
+      <ul>
+        {%- for day in site.data.dates.days %}
+        <li><i><span><span>May </span>{{ day.date | split: " " | last }}</span> {{ day.what }}</i></li>
+        {%- endfor %}
+      </ul>
+    </div>
+    <div class="grey">
+      <h1>Call for Proposals</h1>
+      <p>Share a completed study or a work in progress on how a change made in light of AI affects learning.</p>
+      <p><a class="cta" href="{{ '/call-for-proposals/' | relative_url }}">Read the Call for Proposals</a></p>
+    </div>
+  </div>
+</div>
+
+<div class="grid column3 darkgrey boxes" id="important-dates">
+  <h1>Important Dates</h1>
+  {%- for m in site.data.dates.milestones %}
+  <div>
+    <div>
+      <h2>{{ m.name }}</h2>
+    </div>
+    <hr>
+    <p class="aligncenter"><strong>{{ m.date | default: "To Be Announced" }}</strong></p>
+  </div>
+  {%- endfor %}
+</div>
+
+<div class="grid column2 red invert globe" id="subscribe">
+  <h1>Stay Up to Date</h1>
+  <div>
+    <img src="{{ '/images/feature-900x600.jpg' | relative_url }}" alt="Scattered blue dots resolve into lines that lead to charts.">
+  </div>
+  <div>
+    <h2>Hear When Proposals and Registration Open</h2>
+    <p class="cmu-lead">Event updates cover the call for proposals, registration and the program, by email.</p>
+    <h2><a class="btn ghost wide" href="{{ site.subscribe_url }}">Subscribe for Event Updates</a></h2>
+  </div>
+</div>

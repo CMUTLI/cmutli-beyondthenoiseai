@@ -1,0 +1,4 @@
+source "https://rubygems.org"
+
+gem "jekyll", "~> 4.4"
+gem "cmu-web-jekyll-and-plaid", "0.2.13"

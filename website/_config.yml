@@ -1,0 +1,30 @@
+title: Beyond the Noise
+# The line under the site's name.
+description: Clarifying AI's Impact on Learning
+url: https://beyondthenoiseai.org
+theme: cmu-web-jekyll-and-plaid
+plugins:
+  - jekyll-default-layout
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-relative-links
+  - jekyll-titles-from-headings
+
+# The Subscribe for Event Updates buttons. "#" until the signup form exists.
+subscribe_url: "#"
+
+cmu:
+  roof: red
+  # The Web Kilt release; 0.8.31 adds the short photo hero.
+  kit: 0.8.31
+  github_link: false
+  # The conference dates, to the right of the site's name.
+  logo: /images/dates.png
+  preview_alt: "Beyond the Noise's home page: students talk around a laptop under floating charts, by a window onto campus."
+  footer:
+    office: Beyond the Noise
+    address: [4765 Forbes Avenue, "Tepper Quad, Suite 1310", "Pittsburgh, PA 15213"]
+    phone: 412-268-2896
+    email: eberly-assist@andrew.cmu.edu
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, scripts]

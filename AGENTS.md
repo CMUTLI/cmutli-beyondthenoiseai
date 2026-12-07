@@ -1,0 +1,36 @@
+# Beyond the Noise: Notes for AI Agents
+
+This repository holds the materials for Beyond the Noise: Clarifying AI's
+Impact on Learning, a conference at Carnegie Mellon University on May
+24-25, 2027. Read [README.md](README.md) first. The rules agents most often
+break here:
+
+- Each kind of material gets its own top-level folder. The website is in
+  `website/`; posters, signs, QR codes and the like go in folders of their
+  own, never inside `website/`.
+- The website is a Jekyll & Plaid site built with the theme's gem
+  (`website/Gemfile`); see [website/README.md](website/README.md) to
+  preview and build it.
+- Pages use CMU's template and the Web Kilt, nothing else. Before writing
+  markup, find the component: ask the Web Kilt MCP server
+  (https://webkilt.andrew.cmu.edu/mcp) or browse the Components page
+  (https://webkilt.andrew.cmu.edu/0/components.html).
+- Use the template's classes first, then the Kilt's (`cmu-`). Never add a
+  site-specific class, a stylesheet or an inline style. If the Kilt lacks
+  something, say so and stop; it gets added to the Kilt.
+- In a `content` section, write the main column's closing `</div>` and
+  `<div class="sidebar">` with no space or line break between them. The
+  template sets the columns inline, so whitespace pushes the sidebar under
+  the main column.
+- Dates live in `website/_data/dates.yml`, and the Subscribe for Event
+  Updates link is `subscribe_url` in `website/_config.yml`. Change them
+  there, not in the pages.
+- Write in AP style, with no serial comma and no em dashes. Use Title Case
+  for headings, buttons and tabs. Follow the Web Kilt's
+  [writing conventions](https://webkilt.andrew.cmu.edu/0/conventions.html).
+- The site is beyondthenoiseai.org; beyondthenoiseai.com redirects there.
+  Both are served from the TLI fleet, which pins the `site.tar.gz`
+  attached to each GitHub release.
+- Made-up people only in examples and screenshots (e.g., Andrew Carnegie,
+  ac00).
+- Versions use semantic versioning as plain numbers (e.g., `0.1.0`).

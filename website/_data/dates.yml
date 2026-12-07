@@ -1,0 +1,23 @@
+# The Important Dates on the home page, in order. Give each a date in AP
+# style (e.g., "Feb. 1, 2027") once it's set; until then it shows
+# "To Be Announced."
+milestones:
+  - name: Proposal Submissions Open
+    date:
+  - name: Proposal Submissions Close
+    date:
+  - name: Proposers Notified
+    date:
+  - name: Registration Opens
+    date:
+  - name: Early Bird Registration Closes
+    date:
+  - name: Regular Registration Closes
+    date:
+
+# The conference itself.
+days:
+  - date: Monday, May 24
+    what: Opening keynote and poster session, late afternoon and evening
+  - date: Tuesday, May 25
+    what: A full day of sessions

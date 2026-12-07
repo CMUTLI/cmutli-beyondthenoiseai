@@ -1,0 +1,41 @@
+# Build the website (website/) for beyondthenoiseai.org and attach it to the tag's GitHub
+# release as site.tar.gz. The TLI fleet pins that file and serves it as it is.
+name: Attach Release Files
+
+on:
+  push:
+    tags: ["[0-9]*"]
+
+permissions:
+  contents: read
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ruby/setup-ruby@341b6d4d1c7bdbe628940ab4e27cbdc9c97950cc # v1.340.0
+        with:
+          ruby-version: "3.4"
+          bundler-cache: true
+          working-directory: website
+      - run: bundle exec jekyll build
+        working-directory: website
+        env:
+          JEKYLL_ENV: production
+      - run: test -f website/_site/index.html
+      # Put the site in one top-level folder, which Nix strips when it unpacks the archive.
+      - run: mv website/_site beyondthenoiseai-site && tar -czf site.tar.gz beyondthenoiseai-site
+      # Wait up to 30 minutes for a person to make the release, then attach the files.
+      - name: Attach to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 60); do
+            gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 && break
+            sleep 30
+          done
+          gh release upload "$GITHUB_REF_NAME" site.tar.gz --clobber
