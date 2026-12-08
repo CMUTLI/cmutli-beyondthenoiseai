@@ -22,7 +22,7 @@ https://beyondthenoiseai.org/ (beyondthenoiseai.com redirects there).
     bundle exec jekyll serve          # http://127.0.0.1:4000/
 
 Each push to `main` also publishes a preview copy on GitHub Pages, at
-https://cmutli.github.io/cmutli-beyondthenoiseai/. It asks search engines
+https://www-dev.beyondthenoiseai.org/. It asks search engines
 not to index it; beyondthenoiseai.org is the real site.
 
 ## Build
