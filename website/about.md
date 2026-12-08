@@ -16,7 +16,9 @@ description: Why Carnegie Mellon is hosting Beyond the Noise, May 24-25, 2027, a
 Beyond the Noise brings instructors and researchers to Carnegie Mellon University in Pittsburgh on May 24-25, 2027, to share what they are learning about AI’s impact on students in higher education.
 {: .cmu-lead}
 
-Much of the discussion about AI in education draws on anecdotes. At the conference, participants will discuss what changed in their courses, how they measured its effects and which findings colleagues at other institutions can use. CMU’s goal is to make this kind of investigation part of everyday teaching practice.
+Instructors are adding AI-based innovations to their courses or changing how they teach in light of AI. Most discussion of those changes is anecdotal or argues how the technology should or should not be used. Systematic studies of how AI changes student learning and experience in real courses are rare, which leaves faculty and administrators without the evidence to understand or guide these decisions.
+
+The conference shares that research with the people who can apply it at scale: faculty, educational developers, administrators, funders and technology developers. It also shows the role instructors can play from producing research results to applying them. CMU’s goal is to make an empirical approach to teaching and learning standard practice across higher education.
 
 </div>
     <img src="{{ '/images/about-900x450.jpg' | relative_url }}" width="900" height="450" alt="">
@@ -55,7 +57,7 @@ learning and using the results to inform educational practices, including:
   <h1>Questions From the Classroom</h1>
   <div>
     <h2>Tutoring</h2>
-    <p>When does an AI tutor help students learn, whether it gives early feedback or answers a question after class?</p>
+    <p>When does an AI tutor help students learn, whether it gives early feedback or answers questions at any hour?</p>
   </div>
   <div>
     <h2>Persistence</h2>
