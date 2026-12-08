@@ -10,8 +10,8 @@ plugins:
   - jekyll-relative-links
   - jekyll-titles-from-headings
 
-# The Subscribe for Event Updates buttons. "#" until the signup form exists.
-subscribe_url: "#"
+# The Subscribe for Event Updates buttons: the Keep in Touch Google Form.
+subscribe_url: "https://docs.google.com/forms/d/e/1FAIpQLSfZz-YkDMqmsZTqy2XHKBfQfHWNko9Ju36hhwDl-yNGb6osqA/viewform"
 
 cmu:
   roof: red
