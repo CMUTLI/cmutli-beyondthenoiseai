@@ -15,9 +15,11 @@ break here:
   markup, find the component: ask the Web Kilt MCP server
   (https://webkilt.andrew.cmu.edu/mcp) or browse the Components page
   (https://webkilt.andrew.cmu.edu/0/components.html).
-- Use the template's classes first, then the Kilt's (`cmu-`). Never add a
-  site-specific class, a stylesheet or an inline style. If the Kilt lacks
-  something, say so and stop; it gets added to the Kilt.
+- Use the template's classes first, then the Kilt's (`cmu-`). If the Kilt
+  lacks something, say so and stop: most gaps get added to the Kilt. Add a
+  site-specific class or stylesheet only once you and the user agree the
+  need is special to this site, not a gap in the Kilt. Never add an inline
+  style.
 - In a `content` section, write the main column's closing `</div>` and
   `<div class="sidebar">` with no space or line break between them. The
   template sets the columns inline, so whitespace pushes the sidebar under
