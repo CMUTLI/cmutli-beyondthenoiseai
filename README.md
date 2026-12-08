@@ -6,6 +6,7 @@ conference at Carnegie Mellon University on May 24-25, 2027.
 | Folder     | What                                                                      |
 | ---------- | ------------------------------------------------------------------------- |
 | `website/` | The conference website, https://beyondthenoiseai.org/ ([README](website/README.md)) |
+| `signage/` | Signs and QR codes for the event, such as the Wi-Fi QR code |
 
 Each kind of material, such as posters, signs or QR codes, gets its own
 folder at the top level.
