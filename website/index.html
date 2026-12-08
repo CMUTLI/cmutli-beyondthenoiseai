@@ -45,11 +45,12 @@ description: A conference at Carnegie Mellon University, May 24-25, 2027, on dat
 
     <p><a class="cta" href="{{ '/about/' | relative_url }}">Read About the Conference</a></p>
   </div><div class="sidebar">
-    <div class="events simple">
+    <div>
       <h1>The Conference</h1>
-      <ul>
+      <ul class="cmu-date-list">
         {%- for day in site.data.dates.days %}
-        <li><i><span><span>May </span>{{ day.date | split: " " | last }}</span> {{ day.what }}</i></li>
+        {%- assign d = day.date | split: " " | last %}
+        <li><time class="cmu-date cmu-date--red" datetime="2027-05-{{ d }}"><span class="cmu-date-month">May</span> <span class="cmu-date-day">{{ d }}</span></time> <span>{{ day.what }}</span></li>
         {%- endfor %}
       </ul>
     </div>
