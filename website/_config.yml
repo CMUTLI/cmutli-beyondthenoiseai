@@ -31,6 +31,6 @@ cmu:
     office: Beyond the Noise
     address: [4765 Forbes Avenue, "Tepper Quad, Suite 1310", "Pittsburgh, PA 15213"]
     phone: 412-268-2896
-    email: eberly-assist@andrew.cmu.edu
+    email: vptli@andrew.cmu.edu
 
 exclude: [README.md, Gemfile, Gemfile.lock, vendor, scripts]
