@@ -6,7 +6,7 @@ permalink: /call-for-proposals/
 description: Proposals for Beyond the Noise, May 24-25, 2027 at Carnegie Mellon University, describe a change made in light of AI and the research that studies its impact.
 ---
 
-# Share Your Classroom Research
+# Share Your Research on AI and Learning
 
 We welcome completed studies and works in progress. Each proposal should describe work that aims to both:
 {: .text-intro}
@@ -23,8 +23,8 @@ We welcome completed studies and works in progress. Each proposal should describ
 
 | Format | Which Work to Bring |
 | --- | --- |
-| **Research Talk** | Present your instructional strategy, research methods and findings. This format suits completed studies. |
-| **Research Idea Exchange** | Give a short, informal presentation on a study in progress. Bring questions for feedback or ideas for collaboration. |
+| **Research Talk** | Present your instructional strategy, research methods and findings. This format is mostly for completed studies. |
+| **Research Idea Exchange** | Give a short, informal presentation, mostly on a work in progress. Bring questions for feedback or ideas for collaboration. |
 | **Poster** | Discuss a completed study or work in progress with attendees at your poster. |
 
 ## Essential Proposal Criteria
@@ -53,6 +53,12 @@ Describe both the instructional change and the study design.
      of impact the study is seeking to investigate, (b) what data might be
      or will be collected to measure the impacts and (c) from whom the data
      might be or will be collected.
+
+Criterion 2a is the same for completed studies and works in progress.
+Criteria 2b and 2c differ: a proposal for a completed study describes data
+collection that already happened, and a proposal for a work in progress
+describes preliminary ideas for it. Criterion 2d applies only to completed
+studies.
 
 <div class="cmu-Callout">
   <p class="cmu-label">Works in Progress</p>

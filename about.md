@@ -18,14 +18,14 @@ description: Why Carnegie Mellon is hosting Beyond the Noise, May 24-25, 2027, a
     <div class="Section">
       <div class="Common flush" markdown="1">
 
-Beyond the Noise brings instructors and researchers to Carnegie Mellon University in Pittsburgh on May 24-25, 2027, to share what they are learning about AI’s impact on students in higher education.
+Beyond the Noise brings faculty, educational developers, technologists, administrators and funders to Carnegie Mellon University in Pittsburgh on May 24-25, 2027, to share what they are learning about AI’s impact on students in higher education.
 {: .text-intro}
 
 <div class="alignright flush"><figure class="Image"><img src="{{ '/images/about-900x450.jpg' | relative_url }}" width="900" height="450" alt=""></figure></div>
 
 Instructors are adding AI-based innovations to their courses or changing how they teach in light of AI. Most discussion of those changes is anecdotal or argues how the technology should or should not be used. Systematic studies of how AI changes student learning and experience in real courses are rare, which leaves faculty and administrators without the evidence to understand or guide these decisions.
 
-The conference shares that research with the people who can apply it at scale: faculty, educational developers, administrators, funders and technology developers. It also shows the role instructors can play from producing research results to applying them. CMU’s goal is to make an empirical approach to teaching and learning standard practice across higher education.
+The conference shares that research with the people who can apply it at scale: faculty, educational developers, administrators, funders and technology developers. It also shows the role instructors can play from producing research results to applying them. The conference takes a key step in making an empirical approach to teaching and learning standard practice across higher education.
 
 ## Who Should Attend
 
@@ -60,20 +60,20 @@ learning and using the results to inform educational practices, including:
     <div class="Panel">
       <div class="Panel__grid Panel__grid--2">
         <div class="Panel__item Common flush">
-          <h3 class="Panel__heading h4">Tutoring</h3>
-          <p>When does an AI tutor help students learn, whether it gives early feedback or answers questions at any hour?</p>
+          <h3 class="Panel__heading h4">Benefits</h3>
+          <p>How can students benefit from using AI, as a personalized tutor, for early feedback or by answering their questions 24/7?</p>
         </div>
         <div class="Panel__item Common flush">
-          <h3 class="Panel__heading h4">Persistence</h3>
-          <p>Under what conditions does using AI make it harder for students to learn or stick with a problem?</p>
+          <h3 class="Panel__heading h4">Learning and Persistence</h3>
+          <p>Under what conditions does AI negatively affect student learning or persistence?</p>
         </div>
         <div class="Panel__item Common flush">
-          <h3 class="Panel__heading h4">Foundations</h3>
-          <p>How can instructors motivate students to practice a skill that an AI tool can already perform?</p>
+          <h3 class="Panel__heading h4">The Basics</h3>
+          <p>How can instructors motivate students to learn the basics when AI tools are so capable?</p>
         </div>
         <div class="Panel__item Common flush">
           <h3 class="Panel__heading h4">Teaching Strategies</h3>
-          <p>Which teaching strategies become possible when instructors or students use AI?</p>
+          <p>What new teaching strategies become possible with the aid of AI?</p>
         </div>
       </div>
     </div>
