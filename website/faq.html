@@ -1,0 +1,169 @@
+---
+layout: sections
+title: Frequently Asked Questions
+nav_title: FAQ
+nav_order: 4
+permalink: /faq/
+description: Answers about Beyond the Noise, May 24-25, 2027 at Carnegie Mellon University, including proposals, registration and who should attend.
+---
+{%- assign opens = site.data.dates.milestones[0].date -%}
+{%- assign closes = site.data.dates.milestones[1].date -%}
+{%- assign registration = site.data.dates.milestones[3].date -%}
+{%- assign email = site.cmu.footer.email -%}
+{%- assign subject = site.cmu.footer.email_subject | url_encode | replace: "+", "%20" -%}
+
+<section class="ContentSidebar">
+  <div class="ContentSidebar__header flush">
+    <h1>Frequently Asked Questions</h1>
+    {%- include cmu/breadcrumbs.html %}
+  </div>
+  <div class="ContentSidebar__subnav flush">
+{% include cmu/subnav.html %}
+  </div>
+  <div class="ContentSidebar__content flush">
+    <div class="Section">
+      <div class="Common flush">
+        <p class="text-intro">Answers about the conference, proposals and registration. Dates that aren't set yet show here once they are.</p>
+      </div>
+    </div>
+
+    <section class="Section" id="conference">
+      <div class="Section__header flush"><h2>The Conference</h2></div>
+      <div class="Section__main flush">
+        <div class="Accordion flush">
+          <div class="Accordion__item" id="faq-when">
+            <h3 class="Accordion__heading"><button class="Accordion__toggle" aria-expanded="false"><span class="link">When and Where Is the Conference?</span></button></h3>
+            <div class="Accordion__collapse"><div class="Accordion__content"><div class="Common flush">
+              <p>May 24-25, 2027, at Carnegie Mellon University in Pittsburgh.</p>
+              <ul>
+                {%- for day in site.data.dates.days %}
+                <li><strong>{{ day.date }}:</strong> {{ day.what }}</li>
+                {%- endfor %}
+              </ul>
+            </div></div></div>
+          </div>
+          <div class="Accordion__item" id="faq-about">
+            <h3 class="Accordion__heading"><button class="Accordion__toggle" aria-expanded="false"><span class="link">What Is the Conference About?</span></button></h3>
+            <div class="Accordion__collapse"><div class="Accordion__content"><div class="Common flush">
+              <p>Research on how AI changes student learning and experience in real courses. Instructors and researchers share studies of changes they made in light of AI, with the people who can apply the results: faculty, educational developers, administrators, funders and technology developers. See <a href="{{ '/about/' | relative_url }}">About the Conference</a>.</p>
+            </div></div></div>
+          </div>
+          <div class="Accordion__item" id="faq-who">
+            <h3 class="Accordion__heading"><button class="Accordion__toggle" aria-expanded="false"><span class="link">Who Should Attend?</span></button></h3>
+            <div class="Accordion__collapse"><div class="Accordion__content"><div class="Common flush">
+              <p>Anyone interested in investigating AI's impact on learning and using the results to inform teaching, including:</p>
+              <ul>
+                <li>Faculty members with courses, innovations or research questions about AI's impact on learning</li>
+                <li>Staff from centers for teaching and learning, institutional research offices and academic technology units</li>
+                <li>Educational researchers, learning scientists and assessment specialists</li>
+                <li>Institutional leaders who can set strategy, secure resources and remove barriers</li>
+              </ul>
+            </div></div></div>
+          </div>
+          <div class="Accordion__item" id="faq-collaborators">
+            <h3 class="Accordion__heading"><button class="Accordion__toggle" aria-expanded="false"><span class="link">Can I Come to Find Research Partners?</span></button></h3>
+            <div class="Accordion__collapse"><div class="Accordion__content"><div class="Common flush">
+              <p>Yes. Individuals looking for research partners are welcome. We especially encourage institutional teams that bring together two or more of the perspectives listed under Who Should Attend.</p>
+            </div></div></div>
+          </div>
+          <div class="Accordion__item" id="faq-program">
+            <h3 class="Accordion__heading"><button class="Accordion__toggle" aria-expanded="false"><span class="link">When Will the Program Be Posted?</span></button></h3>
+            <div class="Accordion__collapse"><div class="Accordion__content"><div class="Common flush">
+              <p>After proposers are notified. It will be on the <a href="{{ '/program/' | relative_url }}">Program</a> page.</p>
+            </div></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="Section" id="proposals">
+      <div class="Section__header flush"><h2>Proposals</h2></div>
+      <div class="Section__main flush">
+        <div class="Accordion flush">
+          <div class="Accordion__item" id="faq-proposal-dates">
+            <h3 class="Accordion__heading"><button class="Accordion__toggle" aria-expanded="false"><span class="link">When Can I Submit a Proposal?</span></button></h3>
+            <div class="Accordion__collapse"><div class="Accordion__content"><div class="Common flush">
+              {%- if opens and closes %}
+              <p>Proposal submissions open {{ opens }} and close {{ closes }}.</p>
+              {%- else %}
+              <p>The dates for proposal submissions haven't been announced yet. Subscribe for event updates to hear when they open.</p>
+              {%- endif %}
+            </div></div></div>
+          </div>
+          <div class="Accordion__item" id="faq-work-in-progress">
+            <h3 class="Accordion__heading"><button class="Accordion__toggle" aria-expanded="false"><span class="link">Can I Propose a Study I Haven't Finished?</span></button></h3>
+            <div class="Accordion__collapse"><div class="Accordion__content"><div class="Common flush">
+              <p>Yes. Works in progress are welcome, including studies that haven't collected data yet. Describe the outcome you want to investigate, the data you might collect and who would provide it.</p>
+            </div></div></div>
+          </div>
+          <div class="Accordion__item" id="faq-formats">
+            <h3 class="Accordion__heading"><button class="Accordion__toggle" aria-expanded="false"><span class="link">What Kinds of Sessions Are There?</span></button></h3>
+            <div class="Accordion__collapse"><div class="Accordion__content"><div class="Common flush">
+              <ul>
+                <li><strong>Research Talk:</strong> your instructional strategy, research methods and findings, for completed studies</li>
+                <li><strong>Research Idea Exchange:</strong> a short, informal presentation on a study in progress, with questions for feedback or ideas for collaboration</li>
+                <li><strong>Poster:</strong> a completed study or work in progress, discussed with attendees at your poster</li>
+              </ul>
+            </div></div></div>
+          </div>
+          <div class="Accordion__item" id="faq-criteria">
+            <h3 class="Accordion__heading"><button class="Accordion__toggle" aria-expanded="false"><span class="link">What Does a Proposal Need to Include?</span></button></h3>
+            <div class="Accordion__collapse"><div class="Accordion__content"><div class="Common flush">
+              <p>Both a change to teaching or learning made in light of AI and a study of its impact. See the <a href="{{ '/call-for-proposals/' | relative_url }}">Call for Proposals</a> for the full criteria and examples.</p>
+              <div class="Buttons Buttons--alt"><a class="Button" href="{{ site.proposal_url }}">Submit a Proposal</a></div>
+            </div></div></div>
+          </div>
+          <div class="Accordion__item" id="faq-nonuse">
+            <h3 class="Accordion__heading"><button class="Accordion__toggle" aria-expanded="false"><span class="link">Do Students Have to Use AI in My Study?</span></button></h3>
+            <div class="Accordion__collapse"><div class="Accordion__content"><div class="Common flush">
+              <p>No. A strategy that directs students' limited use or nonuse of AI qualifies, as does a new assignment or assessment that uses AI.</p>
+            </div></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="Section" id="registration">
+      <div class="Section__header flush"><h2>Registration</h2></div>
+      <div class="Section__main flush">
+        <div class="Accordion flush">
+          <div class="Accordion__item" id="faq-register">
+            <h3 class="Accordion__heading"><button class="Accordion__toggle" aria-expanded="false"><span class="link">How Do I Register?</span></button></h3>
+            <div class="Accordion__collapse"><div class="Accordion__content"><div class="Common flush">
+              {%- if registration %}
+              <p>Registration opens {{ registration }}. See <a href="{{ '/#important-dates' | relative_url }}">Important Dates</a> for the deadlines.</p>
+              {%- else %}
+              <p>Registration hasn't opened yet. Subscribe for event updates to hear when it does.</p>
+              {%- endif %}
+            </div></div></div>
+          </div>
+          <div class="Accordion__item" id="faq-cost">
+            <h3 class="Accordion__heading"><button class="Accordion__toggle" aria-expanded="false"><span class="link">How Much Does It Cost?</span></button></h3>
+            <div class="Accordion__collapse"><div class="Accordion__content"><div class="Common flush">
+              <p>Registration fees haven't been announced yet.</p>
+            </div></div></div>
+          </div>
+          <div class="Accordion__item" id="faq-updates">
+            <h3 class="Accordion__heading"><button class="Accordion__toggle" aria-expanded="false"><span class="link">How Will I Hear About Updates?</span></button></h3>
+            <div class="Accordion__collapse"><div class="Accordion__content"><div class="Common flush">
+              <p>Subscribe for event updates. They cover the call for proposals, registration and the program, by email.</p>
+            </div></div></div>
+          </div>
+          <div class="Accordion__item" id="faq-contact">
+            <h3 class="Accordion__heading"><button class="Accordion__toggle" aria-expanded="false"><span class="link">Who Can I Ask About Something Else?</span></button></h3>
+            <div class="Accordion__collapse"><div class="Accordion__content"><div class="Common flush">
+              <p>Email <a href="mailto:{{ email }}{% if subject != '' %}?subject={{ subject }}{% endif %}">{{ email }}</a>.</p>
+            </div></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="ContentSidebar__sidebar flush">
+    <aside class="Widget Widget--bg Common flush">
+      <h2>Stay Up to Date</h2>
+      <p>Hear when proposals and registration open.</p>
+      <div class="Buttons"><a class="Button" href="{{ site.subscribe_url }}">Subscribe for Event Updates</a></div>
+    </aside>
+  </div>
+</section>

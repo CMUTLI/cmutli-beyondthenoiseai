@@ -9,7 +9,7 @@ description: Proposals for Beyond the Noise, May 24-25, 2027 at Carnegie Mellon 
 # Share Your Classroom Research
 
 We welcome completed studies and works in progress. Each proposal should describe work that aims to both:
-{: .cmu-lead}
+{: .text-intro}
 
 1. Adjust some aspect of teaching or learning in light of AI (e.g., via an
    AI-enabled educational innovation or by directing students' use or nonuse
@@ -54,7 +54,7 @@ Describe both the instructional change and the study design.
      or will be collected to measure the impacts and (c) from whom the data
      might be or will be collected.
 
-<div class="cmu-callout">
+<div class="cmu-Callout">
   <p class="cmu-label">Works in Progress</p>
   <p>You can propose a study before collecting data. Describe the outcome you want to investigate, the data you might collect and who would provide it.</p>
 </div>
@@ -81,4 +81,8 @@ The dates for proposal submissions will be announced soon.
 {%- endif %}
 See [Important Dates](../#important-dates) for the rest.
 
-[Subscribe for Event Updates]({{ site.subscribe_url }}){: .btn}
+[Submit a Proposal]({{ site.proposal_url }}){: .Button}
+{: .Buttons .Buttons--alt}
+
+[Subscribe for Event Updates]({{ site.subscribe_url }}){: .Button}
+{: .Buttons}

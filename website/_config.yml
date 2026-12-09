@@ -1,5 +1,5 @@
 title: Beyond the Noise
-# The line under the site's name.
+# The meta description of pages without their own.
 description: Clarifying AI's Impact on Learning
 url: https://beyondthenoiseai.org
 theme: cmu-web-jekyll-and-plaid
@@ -13,24 +13,16 @@ plugins:
 # The Subscribe for Event Updates buttons: the Keep in Touch Google Form.
 subscribe_url: "https://docs.google.com/forms/d/e/1FAIpQLSfZz-YkDMqmsZTqy2XHKBfQfHWNko9Ju36hhwDl-yNGb6osqA/viewform"
 
+# The Submit a Proposal buttons: the Call for Proposals Google Form.
+proposal_url: "https://docs.google.com/forms/d/1z3InApEbroKhn3tPeW7oDUx3Tk8Oq62HtPe37LVt4FI/viewform"
+
 cmu:
-  roof: red
-  # The Web Kilt release; 0.8.31 adds the short photo hero.
-  kit: 0.8.35
-  github_link: false
-  # The tabs: Home first, then the main pages
-  nav:
-    - index.html
-    - call-for-proposals.md
-    - program.html
-    - about.md
-  # The conference dates, to the right of the site's name.
-  logo: /images/dates.png
   preview_alt: "Beyond the Noise's home page: students talk around a laptop under floating charts, by a window onto campus."
   footer:
     office: Beyond the Noise
     address: [4765 Forbes Avenue, "Tepper Quad, Suite 1310", "Pittsburgh, PA 15213"]
     phone: 412-268-2896
-    email: eberly-assist@andrew.cmu.edu
+    email: vptli@andrew.cmu.edu
+    email_subject: Beyond the Noise Conference Inquiry
 
 exclude: [README.md, Gemfile, Gemfile.lock, vendor, scripts]

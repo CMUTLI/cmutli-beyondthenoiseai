@@ -1,0 +1,5 @@
+# Preview with the Web Kilt's line 1 checkout, served on port 3101 by its
+# docs server (npm run docs -- 3101), until the kit has a line 1 release:
+#   bundle exec jekyll serve --config _config.yml,_config.dev.yml --port 4311
+cmu:
+  kit_url: http://127.0.0.1:3101

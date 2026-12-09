@@ -19,7 +19,11 @@ https://beyondthenoiseai.org/ (beyondthenoiseai.com redirects there).
 
     cd website
     bundle install
-    bundle exec jekyll serve          # http://127.0.0.1:4000/
+    bundle exec jekyll serve --config _config.yml,_config.dev.yml   # http://127.0.0.1:4000/
+
+`_config.dev.yml` loads the Web Kilt from a local copy at
+http://127.0.0.1:3101 (the kit's line 1 docs server) until the kit's line 1
+has a release.
 
 Each push to `main` also publishes a preview copy on GitHub Pages, at
 https://www-dev.beyondthenoiseai.org/. It asks search engines

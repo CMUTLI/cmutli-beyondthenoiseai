@@ -14,22 +14,23 @@ break here:
 - Pages use CMU's template and the Web Kilt, nothing else. Before writing
   markup, find the component: ask the Web Kilt MCP server
   (https://webkilt.andrew.cmu.edu/mcp) or browse the Components page
-  (https://webkilt.andrew.cmu.edu/0/components.html).
+  (https://webkilt.andrew.cmu.edu/1/components.html).
 - Use the template's classes first, then the Kilt's (`cmu-`). If the Kilt
   lacks something, say so and stop: most gaps get added to the Kilt. Add a
   site-specific class or stylesheet only once you and the user agree the
   need is special to this site, not a gap in the Kilt. Never add an inline
   style.
-- In a `content` section, write the main column's closing `</div>` and
-  `<div class="sidebar">` with no space or line break between them. The
-  template sets the columns inline, so whitespace pushes the sidebar under
-  the main column.
+- Build each page the way the template builds that kind of page: a home
+  page is a `Hero` and full-width sections; a page with side navigation is
+  a `ContentSidebar` with its header, `cmu/subnav.html` and sidebar
+  widgets.
 - Dates live in `website/_data/dates.yml`, and the Subscribe for Event
-  Updates link is `subscribe_url` in `website/_config.yml`. Change them
+  Updates link is `subscribe_url` and the Submit a Proposal link is
+  `proposal_url`, both in `website/_config.yml`. Change them
   there, not in the pages.
 - Write in AP style, with no serial comma and no em dashes. Use Title Case
   for headings, buttons and tabs. Follow the Web Kilt's
-  [writing conventions](https://webkilt.andrew.cmu.edu/0/conventions.html).
+  [writing conventions](https://webkilt.andrew.cmu.edu/1/conventions.html).
 - The site is beyondthenoiseai.org; beyondthenoiseai.com redirects there.
   Both are served from the TLI fleet, which pins the `site.tar.gz`
   attached to each GitHub release.

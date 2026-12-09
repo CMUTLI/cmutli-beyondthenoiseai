@@ -1,4 +1,5 @@
 source "https://rubygems.org"
 
 gem "jekyll", "~> 4.4"
-gem "cmu-web-jekyll-and-plaid", "0.2.13"
+# Line 1 of the theme, from a local checkout until 1.0.0 is on RubyGems.org
+gem "cmu-web-jekyll-and-plaid", path: "../../../../cmu-web/themes/cmu-web-jekyll-and-plaid-1x/packages/jekyll"
