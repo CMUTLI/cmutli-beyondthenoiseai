@@ -14,7 +14,7 @@ plugins:
 subscribe_url: "https://docs.google.com/forms/d/e/1FAIpQLSfZz-YkDMqmsZTqy2XHKBfQfHWNko9Ju36hhwDl-yNGb6osqA/viewform"
 
 # The Submit a Proposal buttons: the Call for Proposals Google Form.
-proposal_url: "https://docs.google.com/forms/d/1z3InApEbroKhn3tPeW7oDUx3Tk8Oq62HtPe37LVt4FI/viewform"
+proposal_url: "https://docs.google.com/forms/d/e/1FAIpQLSdAxMhH3Uv1lT_G1sya7e3h39zRGizhkIWpWaCsHO8lv8WebQ/viewform"
 
 cmu:
   preview_alt: "Beyond the Noise's home page: students talk around a laptop under floating charts, by a window onto campus."
