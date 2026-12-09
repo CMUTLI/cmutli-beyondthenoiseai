@@ -50,11 +50,12 @@ description: A conference at Carnegie Mellon University, May 24-25, 2027, on dat
   <div class="ContentSidebar__sidebar flush">
     <aside class="Widget Widget--bg Common flush">
       <h2>The Conference</h2>
-      <div class="Events">
+      <ul class="cmu-DateList">
         {%- for day in site.data.dates.days %}
-        <div class="Events__item"><div class="flush"><p class="meta meta--alt">{{ day.date }}</p><h3 class="h5">{{ day.what }}</h3></div></div>
+        {%- assign d = day.date | split: " " | last %}
+        <li><time class="cmu-Date cmu-Date--red" datetime="2027-05-{{ d }}"><span class="cmu-Date__month">May</span> <span class="cmu-Date__day">{{ d }}</span></time> <span>{{ day.what }}</span></li>
         {%- endfor %}
-      </div>
+      </ul>
     </aside>
   </div>
 </section>
