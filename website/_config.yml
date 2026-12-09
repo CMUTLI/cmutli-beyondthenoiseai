@@ -18,6 +18,12 @@ cmu:
   # The Web Kilt release; 0.8.31 adds the short photo hero.
   kit: 0.8.35
   github_link: false
+  # The tabs: Home first, then the main pages
+  nav:
+    - index.html
+    - call-for-proposals.md
+    - program.html
+    - about.md
   # The conference dates, to the right of the site's name.
   logo: /images/dates.png
   preview_alt: "Beyond the Noise's home page: students talk around a laptop under floating charts, by a window onto campus."
