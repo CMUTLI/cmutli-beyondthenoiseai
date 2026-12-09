@@ -16,7 +16,7 @@ subscribe_url: "https://docs.google.com/forms/d/e/1FAIpQLSfZz-YkDMqmsZTqy2XHKBfQ
 cmu:
   roof: red
   # The Web Kilt release; 0.8.31 adds the short photo hero.
-  kit: 0.8.35
+  kit: 0.8.37
   github_link: false
   # The conference dates, to the right of the site's name.
   logo: /images/dates.png
