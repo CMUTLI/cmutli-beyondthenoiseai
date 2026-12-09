@@ -34,3 +34,6 @@ break here:
 - Made-up people only in examples and screenshots (e.g., Andrew Carnegie,
   ac00).
 - Versions use semantic versioning as plain numbers (e.g., `0.1.0`).
+
+- Use Conventional Commits for commit messages (e.g., `feat: add a page`,
+  `fix: correct a link` and `docs: clarify the setup`).
