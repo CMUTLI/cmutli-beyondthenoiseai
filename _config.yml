@@ -25,4 +25,4 @@ cmu:
     email: vptli@andrew.cmu.edu
     email_subject: Beyond the Noise Conference Inquiry
 
-exclude: [README.md, Gemfile, Gemfile.lock, vendor, scripts]
+exclude: [README.md, AGENTS.md, CLAUDE.md, Gemfile, Gemfile.lock, vendor, scripts]

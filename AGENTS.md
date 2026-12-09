@@ -1,16 +1,13 @@
 # Beyond the Noise: Notes for AI Agents
 
-This repository holds the materials for Beyond the Noise: Clarifying AI's
+This repository holds the website for Beyond the Noise: Clarifying AI's
 Impact on Learning, a conference at Carnegie Mellon University on May
 24-25, 2027. Read [README.md](README.md) first. The rules agents most often
 break here:
 
-- Each kind of material gets its own top-level folder. The website is in
-  `website/`; posters, signs, QR codes and the like go in folders of their
-  own, never inside `website/`.
-- The website is a Jekyll & Plaid site built with the theme's gem
-  (`website/Gemfile`); see [website/README.md](website/README.md) to
-  preview and build it.
+- This repository is the website: a Jekyll & Plaid site built with the
+  theme's gem (`Gemfile`). See [README.md](README.md) to preview and build
+  it.
 - Pages use CMU's template and the Web Kilt, nothing else. Before writing
   markup, find the component: ask the Web Kilt MCP server
   (https://webkilt.andrew.cmu.edu/mcp) or browse the Components page
@@ -24,9 +21,9 @@ break here:
   page is a `Hero` and full-width sections; a page with side navigation is
   a `ContentSidebar` with its header, `cmu/subnav.html` and sidebar
   widgets.
-- Dates live in `website/_data/dates.yml`, and the Subscribe for Event
+- Dates live in `_data/dates.yml`, and the Subscribe for Event
   Updates link is `subscribe_url` and the Submit a Proposal link is
-  `proposal_url`, both in `website/_config.yml`. Change them
+  `proposal_url`, both in `_config.yml`. Change them
   there, not in the pages.
 - Write in AP style, with no serial comma and no em dashes. Use Title Case
   for headings, buttons and tabs. Follow the Web Kilt's
