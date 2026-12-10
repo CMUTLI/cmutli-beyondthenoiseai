@@ -15,13 +15,10 @@ description: Why Carnegie Mellon is hosting Beyond the Noise, May 24-25, 2027, a
 {% include cmu/subnav.html %}
   </div>
   <div class="ContentSidebar__content flush">
-    <div class="Section">
-      <div class="Common flush" markdown="1">
+    <div class="Common flush" markdown="1">
 
-Beyond the Noise brings faculty, educational developers, technologists, administrators and funders to Carnegie Mellon University in Pittsburgh on May 24-25, 2027, to share what they are learning about AI’s impact on students in higher education.
+Beyond the Noise brings faculty, educational developers, technologists, administrators and funders to Carnegie Mellon University in Pittsburgh on May 24-25, 2027, to share rigorous, data-informed investigations of how changes made in light of AI affect student learning and experience in higher education.
 {: .text-intro}
-
-<div class="alignright flush"><figure class="Image"><img src="{{ '/images/about-900x450.jpg' | relative_url }}" width="900" height="450" alt=""></figure></div>
 
 Right now, higher education is caught in a whirlwind of questions on whether, when, and how to incorporate AI in teaching and learning:
 
@@ -32,37 +29,30 @@ Right now, higher education is caught in a whirlwind of questions on whether, wh
 > *How can I motivate students to learn the “basics” when AI tools are so capable?*
 >
 > *What new teaching strategies become possible with the aid of AI?*
+{: .about-questions }
+
+<div class="alignright flush"><figure class="Image"><img src="{{ '/images/about-900x450.jpg' | relative_url }}" width="900" height="450" alt=""></figure></div>
 
 Even when educators take action in response to these questions – introducing AI-based innovations or otherwise adjusting their teaching in light of AI – the associated discourse remains largely anecdotal or dominated by philosophical accounts of how the technology should or should not be used.
 
 Unfortunately, systematic study of how AI *actually changes* student learning and experience in real courses is too rare. So, higher education faculty and administrators are left with a gap in both understanding and guidance related to AI in teaching and learning.
 
-CMU is hosting “Beyond the Noise: Clarifying AI’s Impact on Learning” to address this gap. The conference embraces an intentionally focused yet profoundly impactful goal: **sharing rigorous, data-informed investigations on how AI impacts student learning, student experience, and the overall educational process**. By bringing together faculty (as teachers and researchers), educational developers, administrators, funders, and technology developers, the conference creates a venue for disseminating transferable results to those who can make a difference *at scale.* It also highlights the important role instructors can play throughout the research-to-practice process – from producing research results to applying them. As such, this conference takes a key step in making an *empirical approach to teaching and learning standard practice across higher education*.
+CMU is hosting “Beyond the Noise: Clarifying AI’s Impact on Learning” to address this gap. The conference embraces an intentionally focused yet profoundly impactful goal: **sharing rigorous, data-informed investigations on how AI impacts student learning, student experience, and the overall educational process**.
+
+By bringing together faculty (as teachers and researchers), educational developers, administrators, funders, and technology developers, the conference creates a venue for disseminating transferable results to those who can make a difference *at scale.* It also highlights the important role instructors can play throughout the research-to-practice process – from producing research results to applying them. As such, this conference takes a key step in making an *empirical approach to teaching and learning standard practice across higher education*.
 
 ## Who Should Attend
 
-Anyone who is interested in actively investigating the impacts of AI on
-learning and using the results to inform educational practices, including:
+Anyone who is interested in actively investigating the impacts of AI on learning and using the results to inform educational practices, including:
 
-- Faculty members with courses, innovations or educational research
-  questions related to AI's impact on learning
-- Professionals from centers for teaching and learning, institutional
-  research offices or academic technology units who consult with or support
-  faculty in their role as educators
-- Educational researchers, learning scientists or assessment specialists
-  who are accustomed to conducting social science research
-- Institutional leaders who can set strategy, secure resources and remove
-  barriers
+- Faculty members with courses, innovations, or educational research questions related to AI’s impact on learning;
+- Professionals from centers for teaching and learning, institutional research offices, or academic technology units who consult with and/or support faculty in their role as educators;
+- Educational researchers, learning scientists, or assessment specialists who are accustomed to conducting social science research; and
+- Institutional leaders who can set strategy, secure resources, and remove barriers.
+
+Individuals interested in finding potential research collaborators are welcome to attend, and we especially encourage participation by **institutional teams** that bring together complementary perspectives and capabilities from two or more of the roles listed above.
 
 </div>
-    </div>
-  </div>
-  <div class="ContentSidebar__sidebar flush">
-    <aside class="Widget Widget--bg Common flush">
-      <h2>Finding Collaborators</h2>
-      <p>Individuals looking for research partners are welcome. We especially encourage institutional teams that bring together two or more of these perspectives.</p>
-      <div class="Buttons"><a class="Button" href="{{ site.subscribe_url }}">Subscribe for Event Updates</a></div>
-    </aside>
   </div>
 </section>
 
