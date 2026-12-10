@@ -89,11 +89,9 @@ studies.
   data on the impacts of that strategy, would meet criterion 1 **and**
   criterion 2.
 
-[Submit a Proposal]({{ site.proposal_url }}){: .Button .external}
+[Submit a Proposal]({{ site.proposal_url }}){: .Button}
+[Subscribe for Event Updates]({{ site.subscribe_url }}){: .Button}
 {: .Buttons .Buttons--alt}
-
-[Subscribe for Event Updates]({{ site.subscribe_url }}){: .Button .external}
-{: .Buttons}
 
 </div>
   </div>
