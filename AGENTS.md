@@ -27,8 +27,7 @@ break here:
   there, not in the pages.
 - The Google Forms are the site's own forms, so a button that opens one is
   a call to action (`Buttons Buttons--alt` with a `Button`) and never gets
-  `external`. A link to one in a sentence gets `class="external"`; end the
-  sentence with it, as in "subscribe for event updates."
+  `external`. A link to one in a sentence gets `class="external"`.
 - Write in AP style, with no serial comma and no em dashes. Use Title Case
   for headings, buttons and tabs. Follow the Web Kilt's
   [writing conventions](https://webkilt.andrew.cmu.edu/1/conventions.html).
