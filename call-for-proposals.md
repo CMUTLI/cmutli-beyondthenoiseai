@@ -1,12 +1,21 @@
 ---
-layout: default
+layout: sections
 title: Call for Proposals
 nav_order: 1
 permalink: /call-for-proposals/
 description: Proposals for Beyond the Noise, May 24-25, 2027 at Carnegie Mellon University, describe a change made in light of AI and the research that studies its impact.
 ---
 
-# Share Your Research on AI and Learning
+<section class="ContentSidebar">
+  <div class="ContentSidebar__header flush">
+    <h1>Share Your Research on AI and Learning</h1>
+    {%- include cmu/breadcrumbs.html %}
+  </div>
+  <div class="ContentSidebar__subnav flush">
+{% include cmu/subnav.html %}
+  </div>
+  <div class="ContentSidebar__content flush">
+    <div class="Common flush" markdown="1">
 
 We welcome completed studies and works in progress. Each proposal should describe work that aims to both:
 {: .text-intro}
@@ -21,11 +30,15 @@ We welcome completed studies and works in progress. Each proposal should describ
 
 ## Session Formats
 
+<div class="Table__stack" markdown="1">
+
 | Format | Which Work to Bring |
 | --- | --- |
 | **Research Talk** | Present your instructional strategy, research methods and findings. This format is mostly for completed studies. |
 | **Research Idea Exchange** | Give a short, informal presentation, mostly on a work in progress. Bring questions for feedback or ideas for collaboration. |
 | **Poster** | Discuss a completed study or work in progress with attendees at your poster. |
+
+</div>
 
 ## Essential Proposal Criteria
 
@@ -76,23 +89,15 @@ studies.
   data on the impacts of that strategy, would meet criterion 1 **and**
   criterion 2.
 
-## Dates
-
-{% assign opens = site.data.dates.milestones | where: "name", "Proposal Submissions Open" | first -%}
-{% assign opens = opens.date -%}
-{% assign closes = site.data.dates.milestones | where: "name", "Proposal Submissions Close" | first -%}
-{% assign closes = closes.date -%}
-{% if opens and closes -%}
-Proposal submissions open {{ opens }} and close {{ closes }}.
-{%- elsif opens -%}
-Proposal submissions open {{ opens }}. The closing date will be announced soon.
-{%- else -%}
-The dates for proposal submissions will be announced soon.
-{%- endif %}
-See [Important Dates](../#important-dates) for the rest.
-
 [Submit a Proposal]({{ site.proposal_url }}){: .Button .external}
 {: .Buttons .Buttons--alt}
 
 [Subscribe for Event Updates]({{ site.subscribe_url }}){: .Button .external}
 {: .Buttons}
+
+</div>
+  </div>
+  <div class="ContentSidebar__sidebar flush">
+{% include proposal-dates.html %}
+  </div>
+</section>

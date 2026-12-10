@@ -35,8 +35,7 @@ description: A conference at Carnegie Mellon University, May 24-25, 2027, on dat
             We hope you will join us in building a community committed to moving discussions of AI and
             education beyond anecdotes and toward data-informed strategies and implementation.
           </p>
-          <div class="Buttons Buttons--alt"><a class="Button" href="{{ '/about/' | relative_url }}">About the Conference</a></div>
-          <h2>Who Should Attend</h2>
+          <h3>Who Should Attend</h3>
           <p>Anyone investigating how AI affects learning and using the results to inform teaching, including:</p>
           <ul>
             <li>Faculty members with courses, innovations or research questions about AI and learning</li>
@@ -45,22 +44,11 @@ description: A conference at Carnegie Mellon University, May 24-25, 2027, on dat
             <li>Institutional leaders who set strategy and secure resources</li>
           </ul>
           <p>Institutional teams that combine two or more of these roles are especially welcome.</p>
+          <div class="Buttons Buttons--alt"><a class="Button" href="{{ '/about/' | relative_url }}">About the Conference</a> <a class="Button" href="{{ '/call-for-proposals/' | relative_url }}">Call for Proposals</a></div>
     </div>
   </div>
   <div class="ContentSidebar__sidebar flush">
-    {%- assign opens = site.data.dates.milestones | where: "name", "Proposal Submissions Open" | first %}
-    {%- assign closes = site.data.dates.milestones | where: "name", "Proposal Submissions Close" | first %}
-    <aside class="Widget Widget--bg Common flush">
-      <h2>Proposal Dates</h2>
-      {%- if opens.date and closes.date %}
-      <p>Proposal submissions open {{ opens.date }} and close {{ closes.date }}.</p>
-      {%- elsif opens.date %}
-      <p>Proposal submissions open {{ opens.date }}. The closing date will be announced soon.</p>
-      {%- else %}
-      <p>The dates for proposal submissions will be announced soon.</p>
-      {%- endif %}
-      <div class="Buttons"><a class="Button external" href="{{ site.proposal_url }}">Submit a Proposal</a></div>
-    </aside>
+{% include proposal-dates.html %}
     <aside class="Widget Widget--bg Common flush">
       <h2>The Conference</h2>
       <ul class="cmu-DateList">

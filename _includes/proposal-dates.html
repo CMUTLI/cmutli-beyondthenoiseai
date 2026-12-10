@@ -1,0 +1,21 @@
+{%- comment -%}
+  The Proposal Dates sidebar widget: a date block for each proposal milestone
+  that has a date in _data/dates.yml, the rest as to be announced, and the
+  Submit a Proposal button.
+{%- endcomment %}
+    <aside class="Widget Widget--bg Common flush">
+      <h2>Proposal Dates</h2>
+      {%- assign dated = site.data.dates.milestones | where_exp: "m", "m.date" %}
+      {%- assign undated = site.data.dates.milestones | where_exp: "m", "m.date == nil" | map: "name" %}
+      {%- if dated.size > 0 %}
+      <ul class="cmu-DateList">
+        {%- for m in dated %}
+        <li><time class="cmu-Date cmu-Date--red" datetime="{{ m.date | date: '%Y-%m-%d' }}"><span class="cmu-Date__month">{{ m.date | date: '%b' }}</span> <span class="cmu-Date__day">{{ m.date | date: '%-d' }}</span></time> <span>{{ m.name }}</span></li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+      {%- if undated.size > 0 %}
+      <p>To be announced: {{ undated | join: ", " }}.</p>
+      {%- endif %}
+      <div class="Buttons"><a class="Button external" href="{{ site.proposal_url }}">Submit a Proposal</a></div>
+    </aside>
