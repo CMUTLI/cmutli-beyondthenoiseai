@@ -17,8 +17,8 @@ subscribe_url: "https://docs.google.com/forms/d/e/1FAIpQLSfZz-YkDMqmsZTqy2XHKBfQ
 proposal_url: "https://docs.google.com/forms/d/e/1FAIpQLSdAxMhH3Uv1lT_G1sya7e3h39zRGizhkIWpWaCsHO8lv8WebQ/viewform"
 
 cmu:
-  # The Web Kilt release; 1.0.0-rc.2 matches a Button's height to a call to action beside it.
-  kit: 1.0.0-rc.3
+  # The Web Kilt release
+  kit: 1.0.0-rc.4
   preview_alt: "Beyond the Noise's home page: students talk around a laptop under floating charts, by a window onto campus."
   footer:
     office: Beyond the Noise
