@@ -22,14 +22,10 @@ Beyond the Noise brings faculty, educational developers, technologists, administ
 
 Right now, higher education is caught in a whirlwind of questions on whether, when, and how to incorporate AI in teaching and learning:
 
-> *How can my students benefit from using AI – as a personalized tutor, for early feedback, by answering their questions 24/7?*
->
-> *Under what conditions does AI negatively impact student learning or persistence?*
->
-> *How can I motivate students to learn the “basics” when AI tools are so capable?*
->
-> *What new teaching strategies become possible with the aid of AI?*
-{: .about-questions }
+- *“How can my students benefit from using AI – as a personalized tutor, for early feedback, by answering their questions 24/7?”*
+- *“Under what conditions does AI negatively impact student learning or persistence?”*
+- *“How can I motivate students to learn the ‘basics’ when AI tools are so capable?”*
+- *“What new teaching strategies become possible with the aid of AI?”*
 
 <div class="alignright flush"><figure class="Image"><img src="{{ '/images/about-900x450.jpg' | relative_url }}" width="900" height="450" alt=""></figure></div>
 
