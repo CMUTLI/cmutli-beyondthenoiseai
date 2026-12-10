@@ -23,9 +23,21 @@ Beyond the Noise brings faculty, educational developers, technologists, administ
 
 <div class="alignright flush"><figure class="Image"><img src="{{ '/images/about-900x450.jpg' | relative_url }}" width="900" height="450" alt=""></figure></div>
 
-Instructors are adding AI-based innovations to their courses or changing how they teach in light of AI. Most discussion of those changes is anecdotal or argues how the technology should or should not be used. Systematic studies of how AI changes student learning and experience in real courses are rare, which leaves faculty and administrators without the evidence to understand or guide these decisions.
+Right now, higher education is caught in a whirlwind of questions on whether, when, and how to incorporate AI in teaching and learning:
 
-The conference shares that research with the people who can apply it at scale: faculty, educational developers, administrators, funders and technology developers. It also shows the role instructors can play from producing research results to applying them. The conference takes a key step in making an empirical approach to teaching and learning standard practice across higher education.
+> *How can my students benefit from using AI – as a personalized tutor, for early feedback, by answering their questions 24/7?*
+>
+> *Under what conditions does AI negatively impact student learning or persistence?*
+>
+> *How can I motivate students to learn the “basics” when AI tools are so capable?*
+>
+> *What new teaching strategies become possible with the aid of AI?*
+
+Even when educators take action in response to these questions – introducing AI-based innovations or otherwise adjusting their teaching in light of AI – the associated discourse remains largely anecdotal or dominated by philosophical accounts of how the technology should or should not be used.
+
+Unfortunately, systematic study of how AI *actually changes* student learning and experience in real courses is too rare. So, higher education faculty and administrators are left with a gap in both understanding and guidance related to AI in teaching and learning.
+
+CMU is hosting “Beyond the Noise: Clarifying AI’s Impact on Learning” to address this gap. The conference embraces an intentionally focused yet profoundly impactful goal: **sharing rigorous, data-informed investigations on how AI impacts student learning, student experience, and the overall educational process**. By bringing together faculty (as teachers and researchers), educational developers, administrators, funders, and technology developers, the conference creates a venue for disseminating transferable results to those who can make a difference *at scale.* It also highlights the important role instructors can play throughout the research-to-practice process – from producing research results to applying them. As such, this conference takes a key step in making an *empirical approach to teaching and learning standard practice across higher education*.
 
 ## Who Should Attend
 
