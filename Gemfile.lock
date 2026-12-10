@@ -178,6 +178,7 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
+  bigdecimal
   cmu-web-jekyll-and-plaid (= 1.0.0.pre.rc.2)
   jekyll (~> 4.4)
 
