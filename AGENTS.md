@@ -28,12 +28,20 @@ break here:
 - Write in AP style, with no serial comma and no em dashes. Use Title Case
   for headings, buttons and tabs. Follow the Web Kilt's
   [writing conventions](https://webkilt.andrew.cmu.edu/1/conventions.html).
+- Before breaking a convention or best practice (the template's, the Web
+  Kilt's, AP style or this file's), name it and wait for the user to
+  confirm, even when the user requested the change. The same goes for
+  using an element for its look instead of its meaning, which breaks how
+  screen readers and other tools read the page. Examples: a button label
+  with no verb ("About the Conference"), a blockquote around a list that
+  quotes no one, a heading chosen for its size, a site-specific style or a
+  heading level that skips one. Mention a confirmed exception in the
+  commit message.
 - The site is beyondthenoiseai.org; beyondthenoiseai.com redirects there.
   Both are served from the TLI fleet, which pins the `site.tar.gz`
   attached to each GitHub release.
 - Made-up people only in examples and screenshots (e.g., Andrew Carnegie,
   ac00).
 - Versions use semantic versioning as plain numbers (e.g., `0.1.0`).
-
 - Use Conventional Commits for commit messages (e.g., `feat: add a page`,
   `fix: correct a link` and `docs: clarify the setup`).
