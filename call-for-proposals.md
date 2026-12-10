@@ -78,17 +78,21 @@ studies.
 
 ## Dates
 
-{% assign opens = site.data.dates.milestones[0].date -%}
-{% assign closes = site.data.dates.milestones[1].date -%}
+{% assign opens = site.data.dates.milestones | where: "name", "Proposal Submissions Open" | first -%}
+{% assign opens = opens.date -%}
+{% assign closes = site.data.dates.milestones | where: "name", "Proposal Submissions Close" | first -%}
+{% assign closes = closes.date -%}
 {% if opens and closes -%}
 Proposal submissions open {{ opens }} and close {{ closes }}.
+{%- elsif opens -%}
+Proposal submissions open {{ opens }}. The closing date will be announced soon.
 {%- else -%}
 The dates for proposal submissions will be announced soon.
 {%- endif %}
 See [Important Dates](../#important-dates) for the rest.
 
-[Submit a Proposal]({{ site.proposal_url }}){: .Button}
+[Submit a Proposal]({{ site.proposal_url }}){: .Button .external}
 {: .Buttons .Buttons--alt}
 
-[Subscribe for Event Updates]({{ site.subscribe_url }}){: .Button}
+[Subscribe for Event Updates]({{ site.subscribe_url }}){: .Button .external}
 {: .Buttons}
