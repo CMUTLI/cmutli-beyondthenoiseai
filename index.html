@@ -10,18 +10,9 @@ description: A conference at Carnegie Mellon University, May 24-25, 2027, on dat
       <p class="text-eyebrow">May 24-25, 2027 at Carnegie Mellon University, Pittsburgh</p>
       <h1>Beyond the Noise: Clarifying AI's Impact on Learning</h1>
       <p>A conference to promote data-informed investigations of AI's impact in higher education.</p>
-      <div class="Buttons Buttons--alt"><a class="Button" href="{{ '/call-for-proposals/' | relative_url }}">Read the Call for Proposals</a></div>
+      <div class="Buttons Buttons--alt"><a class="Button external" href="{{ site.subscribe_url }}">Subscribe for Event Updates</a></div>
     </div>
   </div>
-</section>
-
-<section class="Update theme-dark flush" id="subscribe">
-  <div class="Common flush">
-    <p class="text-eyebrow">Stay Up to Date</p>
-    <h2>Hear When Proposals and Registration Open</h2>
-    <p>Event updates cover the call for proposals, registration and the program, by email.</p>
-  </div>
-  <div class="Buttons"><a class="Button" href="{{ site.subscribe_url }}">Subscribe for Event Updates</a></div>
 </section>
 
 <section class="ContentSidebar">
@@ -48,6 +39,19 @@ description: A conference at Carnegie Mellon University, May 24-25, 2027, on dat
     </div>
   </div>
   <div class="ContentSidebar__sidebar flush">
+    {%- assign opens = site.data.dates.milestones | where: "name", "Proposal Submissions Open" | first %}
+    {%- assign closes = site.data.dates.milestones | where: "name", "Proposal Submissions Close" | first %}
+    <aside class="Widget Widget--bg Common flush">
+      <h2>Call for Proposals</h2>
+      {%- if opens.date and closes.date %}
+      <p>Proposal submissions open {{ opens.date }} and close {{ closes.date }}.</p>
+      {%- elsif opens.date %}
+      <p>Proposal submissions open {{ opens.date }}. The closing date will be announced soon.</p>
+      {%- else %}
+      <p>The dates for proposal submissions will be announced soon.</p>
+      {%- endif %}
+      <div class="Buttons Buttons--alt"><a class="Button external" href="{{ site.proposal_url }}">Submit a Proposal</a></div>
+    </aside>
     <aside class="Widget Widget--bg Common flush">
       <h2>The Conference</h2>
       <ul class="cmu-DateList">
