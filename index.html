@@ -10,7 +10,7 @@ description: A conference at Carnegie Mellon University, May 24-25, 2027, on dat
       <p class="text-eyebrow">May 24-25, 2027 at Carnegie Mellon University, Pittsburgh</p>
       <h1>Beyond the Noise: Clarifying AI's Impact on Learning</h1>
       <p>A conference to promote data-informed investigations of AI's impact in higher education.</p>
-      <div class="Buttons Buttons--alt"><a class="Button external" href="{{ site.subscribe_url }}">Subscribe for Event Updates</a></div>
+      <div class="Buttons Buttons--alt"><a class="Button" href="{{ site.subscribe_url }}">Subscribe for Event Updates</a></div>
     </div>
   </div>
 </section>
@@ -35,14 +35,23 @@ description: A conference at Carnegie Mellon University, May 24-25, 2027, on dat
             We hope you will join us in building a community committed to moving discussions of AI and
             education beyond anecdotes and toward data-informed strategies and implementation.
           </p>
-          <div class="Buttons Buttons--alt"><a class="Button" href="{{ '/about/' | relative_url }}">Read About the Conference</a></div>
+          <div class="Buttons Buttons--alt"><a class="Button" href="{{ '/about/' | relative_url }}">About the Conference</a></div>
+          <h2>Who Should Attend</h2>
+          <p>Anyone investigating how AI affects learning and using the results to inform teaching, including:</p>
+          <ul>
+            <li>Faculty members with courses, innovations or research questions about AI and learning</li>
+            <li>Staff of teaching and learning centers, institutional research offices and academic technology units</li>
+            <li>Educational researchers, learning scientists and assessment specialists</li>
+            <li>Institutional leaders who set strategy and secure resources</li>
+          </ul>
+          <p>Institutional teams that combine two or more of these roles are especially welcome.</p>
     </div>
   </div>
   <div class="ContentSidebar__sidebar flush">
     {%- assign opens = site.data.dates.milestones | where: "name", "Proposal Submissions Open" | first %}
     {%- assign closes = site.data.dates.milestones | where: "name", "Proposal Submissions Close" | first %}
     <aside class="Widget Widget--bg Common flush">
-      <h2>Call for Proposals</h2>
+      <h2>Proposal Dates</h2>
       {%- if opens.date and closes.date %}
       <p>Proposal submissions open {{ opens.date }} and close {{ closes.date }}.</p>
       {%- elsif opens.date %}
@@ -50,7 +59,7 @@ description: A conference at Carnegie Mellon University, May 24-25, 2027, on dat
       {%- else %}
       <p>The dates for proposal submissions will be announced soon.</p>
       {%- endif %}
-      <div class="Buttons Buttons--alt"><a class="Button external" href="{{ site.proposal_url }}">Submit a Proposal</a></div>
+      <div class="Buttons"><a class="Button external" href="{{ site.proposal_url }}">Submit a Proposal</a></div>
     </aside>
     <aside class="Widget Widget--bg Common flush">
       <h2>The Conference</h2>
