@@ -18,7 +18,7 @@ proposal_url: "https://docs.google.com/forms/d/e/1FAIpQLSdAxMhH3Uv1lT_G1sya7e3h3
 
 cmu:
   # The Web Kilt release
-  kit: 1.0.0-rc.4
+  kit: 1.0.0-rc.5
   preview_alt: "Beyond the Noise's home page: students talk around a laptop under floating charts, by a window onto campus."
   footer:
     office: Beyond the Noise
