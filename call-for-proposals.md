@@ -24,10 +24,12 @@ We welcome completed studies and works in progress. Proposals should meet these 
    AI<br>_For example, this may include a new instructional activity,
    assessment or assignment; an AI-enabled educational innovation or tool;
    or a strategy that directs students' use/non-use of AI._
-2. Study impacts of the adjustment/adaptation with rigorous study
+2. Study impacts of the adjustment/adaptation with a rigorous study
    design.<br>_For example, this could involve collecting direct measures
    of student performance and including a relevant comparison group via an
    experimental, quasi-experimental or other study design._
+
+Note: Quantitative, qualitative and mixed methods studies are all eligible.
 
 ## Session Formats
 
@@ -79,7 +81,7 @@ These additional criteria will also be considered:
   data on the impacts of that strategy would meet criterion 1 _and_
   criterion 2 as a work in progress.
 
-[Submit a Proposal]({{ site.proposal_url }}){: .Button}
+[Submit a Proposal]({{ site.proposal_url }}){: .Button target="_blank" rel="noopener"}
 [Subscribe for Event Updates]({{ site.subscribe_url }}){: .Button target="_blank" rel="noopener"}
 {: .Buttons .Buttons--alt}
 
