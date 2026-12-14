@@ -5,3 +5,55 @@
 .proposal-actions--submit {
   margin-top: calc(var(--gap) * .5);
 }
+
+#quote {
+  padding-block: calc(var(--panel) * .5);
+}
+
+#quote .Testimonial .Image img {
+  width: 90%;
+  margin-left: auto;
+}
+
+.PreFooter.theme-dark {
+  --background: #182c4b;
+  background-color: var(--background);
+  grid-template-columns: 1fr;
+  justify-items: center;
+  isolation: isolate;
+  overflow: hidden;
+  position: relative;
+  text-align: center;
+}
+
+.PreFooter.theme-dark::before {
+  background: url("/images/prefooter-ai-network.png") center / cover no-repeat;
+  content: "";
+  inset: 0;
+  opacity: .3;
+  position: absolute;
+  z-index: 0;
+}
+
+.PreFooter.theme-dark > * {
+  position: relative;
+  z-index: 1;
+}
+
+.PreFooter .Common {
+  max-width: none;
+}
+
+.PreFooter h2 + h3 {
+  margin-block-start: calc(var(--gap-sm) * .5);
+}
+
+.region-prefooter > .Section {
+  padding-block-start: 1px;
+}
+
+@media (width >= 64em) {
+  .PreFooter {
+    margin-inline: 0;
+  }
+}
