@@ -25,9 +25,11 @@ break here:
   Updates link is `subscribe_url` and the Submit a Proposal link is
   `proposal_url`, both in `_config.yml`. Change them
   there, not in the pages.
-- The Google Forms are the site's own forms, so a button that opens one is
-  a call to action (`Buttons Buttons--alt` with a `Button`) and never gets
-  `external`. A link to one in a sentence gets `class="external"`.
+- The Google Forms aren't embedded in the site, so every link to one opens
+  in a new tab (`target="_blank" rel="noopener"`). A button that opens one
+  is still a call to action (`Buttons Buttons--alt` with a `Button`), and
+  the Kilt adds its new-tab icon. A link to one in a sentence also gets
+  `class="external"`.
 - Write in AP style, with no serial comma and no em dashes. Use Title Case
   for headings, buttons and tabs. Follow the Web Kilt's
   [writing conventions](https://webkilt.andrew.cmu.edu/1/conventions.html).
