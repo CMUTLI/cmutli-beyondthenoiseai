@@ -65,6 +65,7 @@ These additional criteria will also be considered:
    investigated and the study design incorporates rigorous research methods
    (e.g., experimental or quasi-experimental designs, grounded theory
    methods).
+{: start="3"}
 
 ## Examples
 
@@ -75,7 +76,7 @@ These additional criteria will also be considered:
 - A proposal that describes an AI-related education strategy that has not
   yet been implemented along with some preliminary ideas for collecting
   data on the impacts of that strategy would meet criterion 1 _and_
-  criterion 2.
+  criterion 2 as a work in progress.
 
 [Submit a Proposal]({{ site.proposal_url }}){: .Button}
 [Subscribe for Event Updates]({{ site.subscribe_url }}){: .Button target="_blank" rel="noopener"}
