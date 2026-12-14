@@ -1,0 +1,7 @@
+.proposal-actions--read {
+  margin-bottom: calc(var(--gap) * .5);
+}
+
+.proposal-actions--submit {
+  margin-top: calc(var(--gap) * .5);
+}

@@ -90,7 +90,7 @@ studies.
   criterion 2.
 
 [Submit a Proposal]({{ site.proposal_url }}){: .Button}
-[Subscribe for Event Updates]({{ site.subscribe_url }}){: .Button}
+[Subscribe for Event Updates]({{ site.subscribe_url }}){: .Button target="_blank" rel="noopener"}
 {: .Buttons .Buttons--alt}
 
 </div>
