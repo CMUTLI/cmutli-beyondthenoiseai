@@ -35,7 +35,7 @@
   background: url("/images/prefooter-ai-network.png") center / cover no-repeat;
   content: "";
   inset: 0;
-  opacity: .3;
+  opacity: .18;
   position: absolute;
   z-index: 0;
 }

@@ -21,7 +21,7 @@
                 <p><a class="link-underline" href="mailto:{{ footer.email }}{{ subject }}">Contact Us</a></p>
                 {%- endif %}
                 {%- if footer.address or footer.phone %}
-                <p>{{ footer.address | join: "<br>" }}{% if footer.address and footer.phone %}<br>{% endif %}{{ footer.phone }}</p>
+                <p>{{ footer.address | join: ", " }}{% if footer.address and footer.phone %}<br>{% endif %}{{ footer.phone }}</p>
                 {%- endif %}
               </div>
             </div>
