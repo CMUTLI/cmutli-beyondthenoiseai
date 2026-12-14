@@ -7,12 +7,7 @@
 }
 
 #quote {
-  margin-block-start: 6px;
   padding-block: 24px;
-}
-
-.FeaturePanel:has(+ #quote) {
-  margin-block-end: 6px;
 }
 
 #quote .Testimonial .Image img {
@@ -32,7 +27,7 @@
 }
 
 .PreFooter.theme-dark::before {
-  background: url("/images/prefooter-ai-network.png") center / cover no-repeat;
+  background: url("/images/prefooter-ai-network.jpg") center / cover no-repeat;
   content: "";
   inset: 0;
   opacity: .18;
@@ -51,10 +46,6 @@
 
 .PreFooter h2 + h3 {
   margin-block-start: calc(var(--gap-sm) * .5);
-}
-
-.region-prefooter > .Section {
-  padding-block-start: 6px;
 }
 
 @media (width >= 64em) {
