@@ -10,7 +10,7 @@
       {%- if dated.size > 0 %}
       <ul class="cmu-DateList">
         {%- for m in dated %}
-        <li><time class="cmu-Date cmu-Date--red" datetime="{{ m.date | date: '%Y-%m-%d' }}"><span class="cmu-Date__month">{{ m.date | date: '%b' }}</span> <span class="cmu-Date__day">{{ m.date | date: '%-d' }}</span></time> <span>{{ m.name }}</span></li>
+        <li><time class="cmu-Date cmu-Date--red" datetime="{{ m.date | date: '%Y-%m-%d' }}"><span class="cmu-Date__month">{{ m.date | date: '%b' }}</span> <span class="cmu-Date__day">{{ m.date | date: '%-d' }}</span></time> <span>{{ m.name }}{% if m.time %}, {{ m.time }}{% endif %}</span></li>
         {%- endfor %}
       </ul>
       {%- endif %}

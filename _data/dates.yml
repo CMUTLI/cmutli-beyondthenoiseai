@@ -1,11 +1,12 @@
-# The Important Dates on the home page, in order. Give each a date in AP
-# style (e.g., "Feb. 1, 2027") once it's set; until then it shows
-# "To Be Announced."
+# The proposal milestones in the Proposal Dates sidebar, in order. Give each
+# a date in AP style (e.g., "Feb. 1, 2027") once it's set; until then it
+# shows "To Be Announced." A time, if any, follows the name.
 milestones:
   - name: Proposal Submissions Open
-    date: Dec. 15, 2026
+    date: Dec. 14, 2026
   - name: Proposal Submissions Close
     date: March 1, 2027
+    time: 11:59 p.m. Pacific time
   - name: Proposers Notified
     date: March 23, 2027
 

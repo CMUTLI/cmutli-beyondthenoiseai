@@ -40,43 +40,31 @@ We welcome completed studies and works in progress. Each proposal should describ
 
 </div>
 
-## Essential Proposal Criteria
+## Proposal Criteria
 
-Describe both the instructional change and the study design.
+Proposals have two _essential_ criteria:
 
 1. **The proposal should describe some aspect of teaching or learning that
    has been, or is planned to be, changed in light of AI.** This could
    involve incorporating an AI-enabled educational innovation or creating a
    new assignment or assessment that leverages AI. It could just as well
    involve implementing a strategy or process that directs students'
-   _limited_ use or _nonuse_ of AI. A wide variety of adjustments, at the
-   course or academic program level, could meet this criterion. This
-   criterion applies in the same way to completed studies and works in
-   progress.
-2. **The proposal should also describe a few key aspects of the research
-   designed to investigate the impacts of the targeted adjustments.** This
-   criterion applies somewhat differently for completed studies and works
-   in progress.
-   - **For completed studies,** the proposal should describe (a) what kinds
-     of impact the study was seeking to investigate, (b) what data was
-     collected to measure the impacts, (c) from whom the data was collected
-     and (d) the results from this data collection, along with potential
-     interpretations or explanations of them.
-   - **For works in progress,** the proposal should describe (a) what kinds
-     of impact the study is seeking to investigate, (b) what data might be
-     or will be collected to measure the impacts and (c) from whom the data
-     might be or will be collected.
+   _limited_ use or _nonuse_ of AI. A wide variety of adjustments or
+   adaptations, at the course or academic program level, are eligible.
+2. **The proposal should also describe several key aspects of the
+   research, implemented or planned, to show how the impact of the
+   adjustment or adaptation was or will be studied.**
 
-Criterion 2a is the same for completed studies and works in progress.
-Criteria 2b and 2c differ: a proposal for a completed study describes data
-collection that already happened, and a proposal for a work in progress
-describes preliminary ideas for it. Criterion 2d applies only to completed
-studies.
+These additional criteria will also be considered:
 
-<div class="cmu-Callout">
-  <p class="cmu-label">Works in Progress</p>
-  <p>You can propose a study before collecting data. Describe the outcome you want to investigate, the data you might collect and who would provide it.</p>
-</div>
+- The extent to which the adjustment or adaptation is guided by past
+  learning science or related research (e.g., implementing mastery
+  learning with AI builds on prior results showing the benefits of mastery
+  learning).
+- The extent to which the data sources align with the impacts to be
+  investigated and the study design incorporates rigorous research methods
+  (e.g., experimental or quasi-experimental designs, grounded theory
+  methods).
 
 ## Examples
 
