@@ -17,16 +17,17 @@ description: Proposals for Beyond the Noise, May 24-25, 2027 at Carnegie Mellon 
   <div class="ContentSidebar__content flush">
     <div class="Common flush" markdown="1">
 
-We welcome completed studies and works in progress. Each proposal should describe work that aims to both:
+We welcome completed studies and works in progress. Proposals should meet these two criteria:
 {: .text-intro}
 
-1. Adjust some aspect of teaching and/or learning in light of AI (e.g., via an
-   AI-enabled educational innovation or by directing students' use/non-use
-   of AI) AND
-2. Study impacts of the adjustment(s) with rigorous study designs (e.g.,
-   collecting direct measures of student performance and including a
-   relevant comparison group, perhaps via an experimental or
-   quasi-experimental design)
+1. Adjust or adapt some aspect of teaching and/or learning in light of
+   AI<br>_For example, this may include a new instructional activity,
+   assessment or assignment; an AI-enabled educational innovation or tool;
+   or a strategy that directs students' use/non-use of AI._
+2. Study impacts of the adjustment/adaptation with rigorous study
+   design.<br>_For example, this could involve collecting direct measures
+   of student performance and including a relevant comparison group via an
+   experimental, quasi-experimental or other study design._
 
 ## Session Formats
 
@@ -34,8 +35,8 @@ We welcome completed studies and works in progress. Each proposal should describ
 
 | Format | Description |
 | --- | --- |
-| **Research Talk** | Standard research presentation, mostly for completed studies, where the presenter describes the instructional strategy implemented in light of AI, the research methods for investigating the impacts of that strategy and results obtained. |
-| **Research Idea Exchange** | A short, informal presentation, mostly for works in progress, intended to elicit feedback and ideas and perhaps even spark collaborations. |
+| **Interactive Research Talk** | 20-minute research presentation for completed studies, where the presenter describes the instructional strategy implemented in light of AI, the research methods for investigating the impacts of that strategy and results obtained. This format also includes interactive discussion of the implications and applications of the research. |
+| **Research Idea Exchange** | 10-minute, less formal presentation for works in progress, intended to elicit feedback and ideas and perhaps even spark collaborations. |
 | **Posters** | Discuss a completed study or work in progress with attendees at your poster. |
 
 </div>
