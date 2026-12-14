@@ -7,7 +7,12 @@
 }
 
 #quote {
-  padding-block: calc(var(--panel) * .5);
+  margin-block-start: 6px;
+  padding-block: 24px;
+}
+
+.FeaturePanel:has(+ #quote) {
+  margin-block-end: 6px;
 }
 
 #quote .Testimonial .Image img {
@@ -49,7 +54,7 @@
 }
 
 .region-prefooter > .Section {
-  padding-block-start: 1px;
+  padding-block-start: 6px;
 }
 
 @media (width >= 64em) {
