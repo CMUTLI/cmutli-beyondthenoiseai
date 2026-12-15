@@ -49,15 +49,7 @@ description: A conference at Carnegie Mellon University, May 24-25, 2027, on dat
   </div>
   <div class="ContentSidebar__sidebar flush">
 {% include proposal-dates.html %}
-    <aside class="Widget Widget--bg Common flush">
-      <h2>The Conference</h2>
-      <ul class="cmu-DateList">
-        {%- for day in site.data.dates.days %}
-        {%- assign d = day.date | split: " " | last %}
-        <li><time class="cmu-Date cmu-Date--red" datetime="2027-05-{{ d }}"><span class="cmu-Date__month">May</span> <span class="cmu-Date__day">{{ d }}</span></time> <span>{{ day.what }}</span></li>
-        {%- endfor %}
-      </ul>
-    </aside>
+{% include conference-days.html %}
   </div>
 </section>
 

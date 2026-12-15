@@ -1,0 +1,13 @@
+{%- comment -%}
+  The Conference sidebar widget: a date block and a line for each day in
+  _data/dates.yml
+{%- endcomment %}
+    <aside class="Widget Widget--bg Common flush">
+      <h2>The Conference</h2>
+      <ul class="cmu-DateList">
+        {%- for day in site.data.dates.days %}
+        {%- assign d = day.date | split: " " | last %}
+        <li><time class="cmu-Date cmu-Date--red" datetime="2027-05-{{ d }}"><span class="cmu-Date__month">May</span> <span class="cmu-Date__day">{{ d }}</span></time> <span>{{ day.what }}</span></li>
+        {%- endfor %}
+      </ul>
+    </aside>

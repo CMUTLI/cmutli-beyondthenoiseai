@@ -1,0 +1,17 @@
+# The hotels on the Location and Accommodations page, nearest first. Give each a
+# name, its distance from the venue and, where there is one, a url. The
+# distance links to a map search for the name in Pittsburgh.
+#
+# SAMPLE: the distances below are rough, for the layout.
+- name: Wyndham Pittsburgh University Center
+  url: https://www.wyndhampittsburghuniversitycenter.com/
+  distance: 0.7 miles
+- name: Hilton Garden Inn Pittsburgh University Place
+  distance: 0.8 miles
+- name: Residence Inn Pittsburgh Oakland/University Place
+  distance: 0.8 miles
+- name: The Oaklander Hotel
+  url: https://www.theoaklanderhotel.com/
+  distance: 0.9 miles
+- name: Hotel Indigo Pittsburgh University-Oakland
+  distance: 1 mile
