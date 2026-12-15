@@ -19,7 +19,7 @@ proposal_url: "https://docs.google.com/forms/d/e/1FAIpQLSdAxMhH3Uv1lT_G1sya7e3h3
 
 cmu:
   # The Web Kilt release
-  kit: 1.0.0-rc.6
+  kit: 1.0.0-rc.7
   # The site's own stylesheet, loaded after the kit
   css: [/assets/css/site.css]
   preview_alt: "Beyond the Noise's home page: students talk around a laptop under floating charts, by a window onto campus."
