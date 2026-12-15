@@ -50,6 +50,13 @@ Individuals interested in finding potential research collaborators are welcome t
 
 </div>
   </div>
+  <div class="ContentSidebar__sidebar flush">
+    <aside class="Widget Widget--bg Common flush">
+      <h2>Plan Your Trip</h2>
+      <p>Beyond the Noise meets at Carnegie Mellon University in Pittsburgh, {{ site.data.dates.conference }}.</p>
+      <div class="Buttons Buttons--alt Buttons--stack"><a class="Button cmu-wide" href="{{ '/location-and-accommodations/#where-to-stay' | relative_url }}">Find a Hotel</a></div>
+    </aside>
+  </div>
 </section>
 
 <section class="Section Section--gray">
