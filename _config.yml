@@ -12,10 +12,10 @@ plugins:
   - jekyll-titles-from-headings
 
 # The Subscribe for Event Updates buttons: the Keep in Touch Google Form.
-subscribe_url: "https://docs.google.com/forms/d/e/1FAIpQLSfZz-YkDMqmsZTqy2XHKBfQfHWNko9Ju36hhwDl-yNGb6osqA/viewform"
+subscribe_url: &subscribe_url "https://docs.google.com/forms/d/e/1FAIpQLSfZz-YkDMqmsZTqy2XHKBfQfHWNko9Ju36hhwDl-yNGb6osqA/viewform"
 
 # The Submit a Proposal buttons: the Call for Proposals Google Form.
-proposal_url: "https://docs.google.com/forms/d/e/1FAIpQLSdAxMhH3Uv1lT_G1sya7e3h39zRGizhkIWpWaCsHO8lv8WebQ/viewform"
+proposal_url: &proposal_url "https://docs.google.com/forms/d/e/1FAIpQLSdAxMhH3Uv1lT_G1sya7e3h39zRGizhkIWpWaCsHO8lv8WebQ/viewform"
 
 cmu:
   # The Web Kilt release
@@ -31,5 +31,15 @@ cmu:
     email_subject: Beyond the Noise Conference Inquiry
     # The conference banner (_includes/conference-banner.html) shows the contact details
     prefooter: false
+    # The site map lists each form under its page
+    links:
+      - title: Submit a Proposal
+        url: *proposal_url
+        under: call-for-proposals.md
+        new_tab: true
+      - title: Subscribe for Event Updates
+        url: *subscribe_url
+        under: about.md
+        new_tab: true
 
 exclude: [README.md, AGENTS.md, CLAUDE.md, Gemfile, Gemfile.lock, vendor, scripts]
