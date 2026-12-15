@@ -2,6 +2,12 @@
   padding-block: 24px;
 }
 
+/* The Call for Proposals panel on the home page: navy behind the text */
+#call-for-proposals .FeaturePanel__content {
+  --background: #182c4b;
+  background-color: #182c4b;
+}
+
 /* The conference banner: navy, with the network picture faint behind it */
 .conference-banner {
   --background: #182c4b;
