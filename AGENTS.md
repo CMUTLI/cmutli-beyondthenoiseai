@@ -17,6 +17,11 @@ break here:
   site-specific class or stylesheet only once you and the user agree the
   need is special to this site, not a gap in the Kilt. Never add an inline
   style.
+- When a request calls for substantial style changes to a component, stop
+  and look for another component that already does what the user
+  describes. Heavy restyling usually means the wrong component was chosen
+  (e.g., centering the PreFooter's text over a faded picture and adding a
+  tagline makes it a full-width section, so build a `Section--bg-image`).
 - Build each page the way the template builds that kind of page: a home
   page is a `Hero` and full-width sections; a page with side navigation is
   a `ContentSidebar` with its header, `cmu/subnav.html` and sidebar
