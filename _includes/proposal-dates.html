@@ -17,6 +17,5 @@
       {%- if undated.size > 0 %}
       <p>To be announced: {{ undated | join: ", " }}.</p>
       {%- endif %}
-      <div class="Buttons Buttons--alt proposal-actions--read"><a class="Button" href="{{ '/call-for-proposals/' | relative_url }}">Call for Proposals</a></div>
-      <div class="Buttons Buttons--alt proposal-actions--submit"><a class="Button" href="{{ site.proposal_url }}" target="_blank" rel="noopener">Submit a Proposal</a></div>
+      <div class="Buttons Buttons--alt Buttons--stack"><a class="Button cmu-wide" href="{{ '/call-for-proposals/' | relative_url }}">Call for Proposals</a> <a class="Button cmu-wide" href="{{ site.proposal_url }}" target="_blank" rel="noopener">Submit a Proposal</a></div>
     </aside>
