@@ -2,11 +2,6 @@
   padding-block: 24px;
 }
 
-#quote .Testimonial .Image img {
-  width: 90%;
-  margin-left: auto;
-}
-
 /* The conference banner: navy, with the network picture faint behind it */
 .conference-banner {
   --background: #182c4b;
