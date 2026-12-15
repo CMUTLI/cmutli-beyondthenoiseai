@@ -22,7 +22,7 @@ Beyond the Noise meets on Carnegie Mellon's campus in Pittsburgh's Oakland neigh
 
 <div class="cmu-Callout">
   <p class="cmu-label">Sample Content</p>
-  <p>The venue, hotels and distances on this page are examples for the layout. None of them is confirmed.</p>
+  <p>The venue, hotels, restaurants and distances on this page are examples for the layout. None of them is confirmed.</p>
 </div>
 
 ## Location
@@ -49,6 +49,14 @@ These hotels are a short trip from the venue. Each distance links to a map.
 {% endfor %}
 
 </div>
+
+## Where to Eat
+
+- **Rohr Café:** coffee and lunch in the Tepper Quad, steps from the auditorium.
+- **Cohon University Center:** several counters and Entropy, the convenience store, a five-minute walk across campus.
+- **Craig Street:** sit-down restaurants and cafes, a 10-minute walk from campus.
+
+To see which campus dining spots are open right now, check [CMUEats](https://cmueats.com/){: .external}.
 
 </div>
   </div>
