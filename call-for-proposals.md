@@ -1,5 +1,5 @@
 ---
-layout: sections
+layout: conference
 title: Call for Proposals
 nav_order: 1
 permalink: /call-for-proposals/

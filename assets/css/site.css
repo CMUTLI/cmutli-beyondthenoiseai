@@ -15,41 +15,15 @@
   margin-left: auto;
 }
 
-.PreFooter.theme-dark {
+/* The conference banner: navy, with the network picture faint behind it */
+.conference-banner {
   --background: #182c4b;
-  background-color: var(--background);
-  grid-template-columns: 1fr;
-  justify-items: center;
-  isolation: isolate;
-  overflow: hidden;
-  position: relative;
-  text-align: center;
 }
 
-.PreFooter.theme-dark::before {
-  background: url("/images/prefooter-ai-network.jpg") center / cover no-repeat;
-  content: "";
-  inset: 0;
+.conference-banner .Section__background:before {
+  content: none;
+}
+
+.conference-banner .Section__background img {
   opacity: .18;
-  position: absolute;
-  z-index: 0;
-}
-
-.PreFooter.theme-dark > * {
-  position: relative;
-  z-index: 1;
-}
-
-.PreFooter .Common {
-  max-width: none;
-}
-
-.PreFooter h2 + h3 {
-  margin-block-start: calc(var(--gap-sm) * .5);
-}
-
-@media (width >= 64em) {
-  .PreFooter {
-    margin-inline: 0;
-  }
 }

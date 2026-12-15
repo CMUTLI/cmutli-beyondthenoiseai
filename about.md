@@ -1,5 +1,5 @@
 ---
-layout: sections
+layout: conference
 title: About
 nav_order: 3
 permalink: /about/

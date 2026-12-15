@@ -10,6 +10,9 @@ milestones:
   - name: Proposers Notified
     date: March 23, 2027
 
+# The conference's dates, in the banner at the bottom of every page.
+conference: May 24-25, 2027
+
 # The conference itself.
 days:
   - date: Monday, May 24
